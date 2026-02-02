@@ -616,7 +616,7 @@ class HomeScreen extends ConsumerWidget {
 
   void _shareWithFriends(BuildContext context, AppLocalizations? l10n) {
     const shareText = 'Check out this awesome party game!';
-    const shareLink = 'https://example.com/imposter-who';
+    const shareLink = 'https://whostheliar.vercel.app/';
     Share.share('$shareText $shareLink');
   }
 
