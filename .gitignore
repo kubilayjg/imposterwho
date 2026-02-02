@@ -43,6 +43,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/.gradle/
+/android/.cxx/
+/android/captures/
+/android/app/build/
 
 .env.local
 .vercel
